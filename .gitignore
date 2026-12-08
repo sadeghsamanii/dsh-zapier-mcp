@@ -1,0 +1,11 @@
+node_modules/
+data/
+logs/
+profiles/
+*.log
+auth.json
+state.json
+creds.json
+*.key
+.env
+.DS_Store
