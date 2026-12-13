@@ -1,0 +1,42 @@
+{
+  "name": "dsh-zapier-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Connect the Zapier MCP endpoint (10,000+ apps) to DSH with a guided OAuth flow.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "src",
+    "README.md",
+    "README.fa.md",
+    "build.mjs"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0 <0.3.0",
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "mcp",
+    "zapier",
+    "automation"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/<your-account>/dsh-plugins.git"
+  },
+  "homepage": "https://github.com/<your-account>/dsh-plugins#dsh-zapier-mcp",
+  "bugs": {
+    "url": "https://github.com/<your-account>/dsh-plugins/issues"
+  },
+  "author": "dsh-plugins contributors"
+}
